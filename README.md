@@ -1,5 +1,9 @@
 # Resgate
 
+> **O Resgate agora se chama FreeGameSpotter e tem o código aberto.** Baixe a versão nova em
+> [RonaldPaiva-Dev/FreeGameSpotter](https://github.com/RonaldPaiva-Dev/FreeGameSpotter/releases/latest).
+> Esta página guarda só a versão 1.0.
+
 Downloads do Resgate para Android e Windows. O código-fonte não é público; aqui ficam só o APK,
 o instalador e as notas de cada versão.
 
